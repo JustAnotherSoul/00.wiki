@@ -1,6 +1,6 @@
 Welcome to the 0x00 wiki!
 
-Project 0x00 - Prolog Regular Expression Evolution 
+Project 0x00 - Regular Expression Evolution 
 
 Goals:  
 Create a program that evolves regular expressions  
